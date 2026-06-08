@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ngawi Arena</title>
+    <title>WILD CROWN</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,7 +11,7 @@
     <!-- NAVBAR -->
     <header>
         <nav class="navbar">
-            <h1 class="logo">NGAWI ARENA</h1>
+            <h1 class="logo">WILD CROWN</h1>
 
             <ul class="menu">
                 <li><a href="#home">Home</a></li>
@@ -26,14 +26,49 @@
     <section id="home" class="hero">
 
         <div class="hero-text">
-            <h1>NGAWI ARENA 6667</h1>
+            <h1>WILD CROWN </h1>
 
             <p>
-                PEMBERANTAS SUKI LIAR!!
+                CATCH 'EM ALL!!
             </p>
+ <script>
+    
+        function showReward(){
+            document.getElementById("reward").innerHTML =
+            "🎉 congrats! you got a new item!";
+        }
 
+        function downloadGame(){
+            alert("Download akan segera dimulai!");
+        }
+
+        let player = 654;
+
+        function addPlayer(){
+            player++;
+            document.getElementById("playerCount").innerHTML =
+            player;
+        }
+
+    alert("Welcome to wild crown! where adventure awaits! are you ready to embark on an epic journey?");
+    let operasi = prompt("choose your first loyal companion👑: Gecqua, Browt, Pombon");
+
+    let hasil;
+    if (operasi === "Gecqua") {
+        hasil = "great choice! dont let their tiny body fool you, they are fierce and loyal!";
+    } else if (operasi === "Browt") {
+        hasil = "you got a great sense of choice! dont let its cute appearance fool you, its powerful attacks can turn the tide of battle!t!";
+    } else if (operasi === "Pombon") {
+        hasil = "adorable pick! its fluffy fur and playful nature make it a joy to have around!";
+    } else {
+        hasil = "ermm..... you sure its in the choice?";
+    }
+
+    alert(hasil);
+</script>
+    
             <button onclick="showReward()">
-                Claim Reward
+                Claim new item here!
             </button>
 
             <p id="reward"></p>
@@ -41,7 +76,7 @@
         </div>
 
         <div class="hero-image">
-            <img src="https://picsum.photos/600/400" alt="Game">
+            <img src="download (1).png" alt="cool shit">
         </div>
 
     </section>
@@ -51,7 +86,7 @@
 
         <h2>Total Players</h2>
 
-        <h1 id="playerCount">1000</h1>
+        <h1 id="playerCount">654</h1>
 
         <button onclick="addPlayer()">
             Join Game
@@ -81,6 +116,12 @@
                 <p>Defeat legendary bosses.</p>
             </div>
 
+             <div class="card">
+                <h3>👑catch the king</h3>
+                <p>Fight and catch the apex worldwide.</p>
+            </div>
+
+
         </div>
 
     </section>
@@ -90,11 +131,7 @@
 
         <h2>Official Trailer</h2>
 
-        <iframe
-            src="https://www.youtube.com/embed/aqz-KE-bpKQ"
-            title="Trailer"
-            allowfullscreen>
-        </iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/1I4Dc2qiWIE?si=nvDctdH814nOcVlG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
     </section>
 
@@ -105,9 +142,11 @@
 
         <div class="gallery-grid">
 
-            <img src="https://picsum.photos/300/200?1">
-            <img src="https://picsum.photos/300/200?2">
-            <img src="https://picsum.photos/300/200?3">
+            <img src="images.jpeg">
+            <img src="download (1).jpeg">
+            <img src="download (2).jpeg">
+            <img src="download (4).jpeg">
+            <img src="images (2).jpeg">
 
         </div>
 
@@ -129,7 +168,7 @@
     <!-- FOOTER -->
     <footer>
 
-        <h3>Cyber Arena</h3>
+        <h3>WILD CROWN</h3>
 
         <div class="social">
             <a href="#">Instagram</a>
@@ -137,7 +176,7 @@
             <a href="#">YouTube</a>
         </div>
 
-        <p>© 2026 Cyber Arena</p>
+        <p>© 2026 WILD CROWN</p>
 
     </footer>
 

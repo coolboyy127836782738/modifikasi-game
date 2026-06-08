@@ -1,8 +1,12 @@
 :root{
     --primary:#ffffff;
-    --dark:#ff66cc;
-    --card:#3b2f1e;
+    --dark:#00c6ff;
+    --card:#ad9066;
     --white:#ffffff;
+}
+
+.box {
+  background: linear-gradient(45deg, #00c6ff, #000000);
 }
 
 *{
@@ -13,12 +17,12 @@
 }
 
 body{
-    background:var(--dark);
+    background: linear-gradient(90deg, #00fbff, #008f92);
     color:var(--white);
 }
 
 header{
-    background:#48371a;
+    background:#cbbb9f;
     position:sticky;
     top:0;
 }
@@ -88,7 +92,7 @@ header{
 
 button{
     background:var(--primary);
-    color:rgb(101, 68, 36);
+    color:rgb(30, 21, 13);
     border:none;
     padding:12px 24px;
     border-radius:8px;
@@ -123,6 +127,8 @@ button:hover{
     margin-top:30px;
 }
 
+
+
 .card{
     background:var(--card);
     width:280px;
@@ -130,7 +136,43 @@ button:hover{
     border-radius:12px;
     transition:0.3s;
 }
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+    transition: transform .3s, box-shadow .3s;
+}
 
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgb(163, 249, 255);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.card p {
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+.card button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #020617;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.card button:hover {
+    opacity: .9;
+}
 .card:hover{
     transform:translateY(-10px);
 }
@@ -178,7 +220,7 @@ button:hover{
 }
 
 footer{
-    background:#111827;
+    background:#806850;
     text-align:center;
     padding:30px;
 }
@@ -199,7 +241,7 @@ footer{
 
 #reward{
     margin-top:15px;
-    color:#facc15;
+    color:#f7e390;
 }
 
 @media(max-width:768px){
